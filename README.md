@@ -44,3 +44,4 @@ Para dúvidas sobre o projeto e replicação da solução, entre em contato com 
 - **Se for replicar com tecnologia**: `03-Plataforma_Digital_e_Dados/Arquitetura_Alto_Nivel.md` + `Modelo_de_Dados_e_Padroes.csv` (template).
 - **Para comprovar replicabilidade**: `05-Metricas_e_Evidencias/Evidencias_Publicas.md`.
 
+
